@@ -1,0 +1,32 @@
+name: library_application
+description: "A new Flutter project."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.2.2 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  get: ^4.6.6
+  file_picker: ^6.1.1
+  http: ^0.13.6
+  supabase_flutter: ^2.0.8
+  external_path: ^1.0.3
+  permission_handler: ^11.3.0
+  cupertino_icons: ^1.0.2
+  image_picker: ^1.0.8
+  url_launcher: ^6.1.7
+  device_info_plus: ^9.1.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.1
+
+flutter:
+  uses-material-design: true
+  assets:
+  - assets/images/

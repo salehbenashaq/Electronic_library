@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "933872351815",
+    "project_id": "mybookapp-fb4d0",
+    "storage_bucket": "mybookapp-fb4d0.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:933872351815:android:1d03ac98e0714b82accf62",
+        "android_client_info": {
+          "package_name": "com.saleh.library_application"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDVc6qz8grPytLkrOVRy4-RAiZxXKMaCZc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
